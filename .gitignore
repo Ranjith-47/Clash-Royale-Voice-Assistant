@@ -1,25 +1,29 @@
-# Python
+# Python / tooling
+.venv/
+venv/
 __pycache__/
 *.pyc
+.pytest_cache/
+build/
+dist/
+*.spec
 
-# downloaded binaries / models (fetched by get_tools.ps1 and video/get_assets.ps1)
-tools/
-video/models/
-video/fonts/
+# Downloaded models (hundreds of MB - get them with: python scripts\download_models.py)
+models/
 
-# runtime / generated files
-voice_log.txt
-crash_log.txt
-grammar.txt
-voice_cache/
-video/voice_cache/
-video/grammar_demo.txt
-video/subs.ass
-video/filter.txt
+# Browser profiles of the assistant's own browser window (cookies, sign-ins)
+browser-profile/
+chrome-profile/
 
-# recordings and QA output
-video/rec*/
-video/probe/
-video/qa/
-video/*.mp4
-*.wav
+# Personal data created while using the assistant
+contacts.json
+drafts/
+logs/
+memory.json
+reminders.json
+
+# Demo video output (the finished video is attached to the GitHub release instead)
+demo_video/
+
+# Personal run sheet (contains real email addresses)
+DEMO_VIDEO_SCRIPT.md
